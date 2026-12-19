@@ -1,0 +1,92 @@
+Bucket: s3://YOUR_FAERS_INPUT_BUCKET/
+Objects: 22,060
+Total size: 265.51 GiB
+
+TOP-LEVEL PREFIXES
+processed                             20,269 objects       159.89 GiB
+raw                                    1,768 objects       105.62 GiB
+results                                   22 objects         0.00 GiB
+s3_test.txt                                1 objects         0.00 GiB
+
+FILE EXTENSIONS
+.parquet          14,965
+(none)             3,543
+.zip               1,767
+._success          1,763
+.png                  11
+.csv                  10
+.txt                   1
+
+PARQUET PREFIXES
+     108  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers/year=2021/quarter=3
+     108  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers/year=2026/quarter=2
+     108  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers_v2/year=2021/quarter=3
+     108  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers_v2/year=2026/quarter=2
+     102  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers/year=2021/quarter=2
+     102  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers/year=2022/quarter=4
+     102  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers_v2/year=2021/quarter=2
+     102  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers_v2/year=2022/quarter=4
+     100  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers_clean/drugs
+     100  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers_clean_v2/drugs
+     100  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers_latest_v2/drugs
+     100  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers_latest_v2/reports
+     100  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers_ml/features/drug_reaction_quarter
+      99  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers/year=2022/quarter=1
+      99  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers/year=2025/quarter=3
+      99  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers_v2/year=2022/quarter=1
+      99  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers_v2/year=2025/quarter=3
+      96  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers/year=2015/quarter=3
+      96  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers/year=2018/quarter=2
+      96  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers/year=2019/quarter=3
+      96  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers/year=2020/quarter=1
+      96  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers/year=2021/quarter=1
+      96  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers/year=2022/quarter=3
+      96  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers_clean/year=2015/quarter=3
+      96  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers_v2/year=2015/quarter=3
+      96  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers_v2/year=2018/quarter=2
+      96  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers_v2/year=2019/quarter=3
+      96  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers_v2/year=2020/quarter=1
+      96  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers_v2/year=2021/quarter=1
+      96  s3://YOUR_FAERS_INPUT_BUCKET/processed/faers_v2/year=2022/quarter=3
+
+FIRST 40 OBJECT KEYS
+processed/faers/year=2004/quarter=1/drug-event-0001-of-0005/_SUCCESS
+processed/faers/year=2004/quarter=1/drug-event-0001-of-0005/drugs.parquet
+processed/faers/year=2004/quarter=1/drug-event-0001-of-0005/reactions.parquet
+processed/faers/year=2004/quarter=1/drug-event-0001-of-0005/reports.parquet
+processed/faers/year=2004/quarter=1/drug-event-0002-of-0005/_SUCCESS
+processed/faers/year=2004/quarter=1/drug-event-0002-of-0005/drugs.parquet
+processed/faers/year=2004/quarter=1/drug-event-0002-of-0005/reactions.parquet
+processed/faers/year=2004/quarter=1/drug-event-0002-of-0005/reports.parquet
+processed/faers/year=2004/quarter=1/drug-event-0003-of-0005/_SUCCESS
+processed/faers/year=2004/quarter=1/drug-event-0003-of-0005/drugs.parquet
+processed/faers/year=2004/quarter=1/drug-event-0003-of-0005/reactions.parquet
+processed/faers/year=2004/quarter=1/drug-event-0003-of-0005/reports.parquet
+processed/faers/year=2004/quarter=1/drug-event-0004-of-0005/_SUCCESS
+processed/faers/year=2004/quarter=1/drug-event-0004-of-0005/drugs.parquet
+processed/faers/year=2004/quarter=1/drug-event-0004-of-0005/reactions.parquet
+processed/faers/year=2004/quarter=1/drug-event-0004-of-0005/reports.parquet
+processed/faers/year=2004/quarter=1/drug-event-0005-of-0005/_SUCCESS
+processed/faers/year=2004/quarter=1/drug-event-0005-of-0005/drugs.parquet
+processed/faers/year=2004/quarter=1/drug-event-0005-of-0005/reactions.parquet
+processed/faers/year=2004/quarter=1/drug-event-0005-of-0005/reports.parquet
+processed/faers/year=2004/quarter=2/drug-event-0001-of-0005/_SUCCESS
+processed/faers/year=2004/quarter=2/drug-event-0001-of-0005/drugs.parquet
+processed/faers/year=2004/quarter=2/drug-event-0001-of-0005/reactions.parquet
+processed/faers/year=2004/quarter=2/drug-event-0001-of-0005/reports.parquet
+processed/faers/year=2004/quarter=2/drug-event-0002-of-0005/_SUCCESS
+processed/faers/year=2004/quarter=2/drug-event-0002-of-0005/drugs.parquet
+processed/faers/year=2004/quarter=2/drug-event-0002-of-0005/reactions.parquet
+processed/faers/year=2004/quarter=2/drug-event-0002-of-0005/reports.parquet
+processed/faers/year=2004/quarter=2/drug-event-0003-of-0005/_SUCCESS
+processed/faers/year=2004/quarter=2/drug-event-0003-of-0005/drugs.parquet
+processed/faers/year=2004/quarter=2/drug-event-0003-of-0005/reactions.parquet
+processed/faers/year=2004/quarter=2/drug-event-0003-of-0005/reports.parquet
+processed/faers/year=2004/quarter=2/drug-event-0004-of-0005/_SUCCESS
+processed/faers/year=2004/quarter=2/drug-event-0004-of-0005/drugs.parquet
+processed/faers/year=2004/quarter=2/drug-event-0004-of-0005/reactions.parquet
+processed/faers/year=2004/quarter=2/drug-event-0004-of-0005/reports.parquet
+processed/faers/year=2004/quarter=2/drug-event-0005-of-0005/_SUCCESS
+processed/faers/year=2004/quarter=2/drug-event-0005-of-0005/drugs.parquet
+processed/faers/year=2004/quarter=2/drug-event-0005-of-0005/reactions.parquet
+processed/faers/year=2004/quarter=2/drug-event-0005-of-0005/reports.parquet

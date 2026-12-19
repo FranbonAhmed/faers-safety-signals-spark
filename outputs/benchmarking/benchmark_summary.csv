@@ -1,0 +1,3 @@
+configuration,seconds,rows_per_second
+Local 1 core,84.148301876,4891785.559815353
+Cluster 4 cores,46.05792710199967,8937342.036440201

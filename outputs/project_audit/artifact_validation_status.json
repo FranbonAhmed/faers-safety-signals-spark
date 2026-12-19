@@ -1,0 +1,19 @@
+{
+  "status": "AUDIT_PASS_FORMAL_REFERENTIAL_CHECK_PENDING",
+  "source": "outputs/logs/00_audit_latest_v2.log",
+  "reports": 20644682,
+  "distinct_report_ids": 20644682,
+  "drugs": 76818305,
+  "reactions": 61923534,
+  "missing_report_ids": {
+    "reports": 0,
+    "drugs": 0,
+    "reactions": 0
+  },
+  "coverage": {
+    "minimum_receipt_date": "2004-01-01",
+    "maximum_receipt_date": "2026-06-30",
+    "partial_final_year": true
+  },
+  "note": "The final artifact archive proves uniqueness and nonmissing keys but did not include the anti-join validation JSON. Run src/02_validate_latest_v2.py before submission."
+}
