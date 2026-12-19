@@ -1,3 +1,3 @@
 # Project website
 
-`index.html` is a self-contained project site. The published GitHub Pages copy is served from `docs/index.html`.
+`index.html` is the self-contained source for the portfolio website. The published GitHub Pages copy is served from `docs/index.html`.
