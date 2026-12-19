@@ -1,7 +1,5 @@
 # FDA FAERS Safety Signal Analytics at Scale
 
-[![Deploy portfolio website](https://github.com/FranbonAhmed/faers-safety-signals-spark/actions/workflows/pages.yml/badge.svg)](https://github.com/FranbonAhmed/faers-safety-signals-spark/actions/workflows/pages.yml)
-
 **Lead developer and primary analyst:** [Franbon Ahmed Mohammed](https://github.com/FranbonAhmed)  
 **Course:** DATS 6450 — Big Data Analysis at Scale, George Washington University  
 **Interactive project site:** [franbonahmed.github.io/faers-safety-signals-spark](https://franbonahmed.github.io/faers-safety-signals-spark/)
